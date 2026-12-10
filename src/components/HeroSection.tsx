@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import {
   ArrowRight,
+  BarChart3,
   Download,
   Github,
   Linkedin,
@@ -222,44 +223,97 @@ export const HeroSection: React.FC = () => {
           </motion.div>
         </div>
 
-        {/* Right Column: Authentic Profile Portrait */}
+        {/* Right Column: Broad Square Profile Card */}
         <div className="order-1 flex justify-center lg:order-2 lg:col-span-5 lg:justify-end">
           <motion.div
             style={{ y: photoParallax }}
-            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, scale: 0.88 }}
-            animate={{ opacity: 1, scale: 1 }}
+            initial={shouldReduceMotion ? { opacity: 1 } : { opacity: 0, scale: 0.94, y: 12 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.7, delay: 0.18, ease: 'easeOut' }}
-            className="relative"
+            className="relative w-full max-w-[340px] sm:max-w-[390px] lg:max-w-[420px]"
           >
-            {/* Ambient Blue & Purple Aura */}
+            {/* Ambient Blue & Cyan Aura */}
             <div
               aria-hidden="true"
-              className="absolute -inset-6 rounded-full bg-gradient-to-tr from-[#3B82F6]/35 via-[#00D9FF]/25 to-[#8B5CF6]/35 blur-2xl"
+              className="absolute -inset-6 rounded-[36px] bg-gradient-to-tr from-[#3B82F6]/25 via-[#00D9FF]/20 to-[#8B5CF6]/25 blur-2xl"
             />
 
-            {/* Animated Glowing Outer Ring */}
-            <div className="relative rounded-full bg-gradient-to-tr from-[#3B82F6] via-[#00D9FF] to-[#8B5CF6] p-[3px] shadow-glow-blue">
-              <div className="relative h-64 w-64 overflow-hidden rounded-full border-4 border-[#07080D] bg-[#10131C] sm:h-80 sm:w-80">
+            {/* Offset Layered Back Frame */}
+            <div
+              aria-hidden="true"
+              className="absolute inset-0 translate-x-3 -translate-y-3 rounded-[28px] border border-[#3B82F6]/20 bg-[#3B82F6]/5 dark:border-[#00D9FF]/15 dark:bg-[#10131C]/55"
+            />
+
+            {/* Main Broad Square Portrait Card */}
+            <div className="relative rounded-[28px] border border-slate-900/10 bg-white/95 p-3.5 shadow-2xl backdrop-blur-xl dark:border-white/10 dark:bg-[#10131C]/95">
+              {/* Broad Square Photo Frame */}
+              <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-slate-900">
                 <img
                   src={PROFILE.photoUrl}
                   alt="Portrait of Mahadasa Abhiram"
                   className="h-full w-full object-cover object-top"
                   loading="eager"
                 />
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#07080D]/90 via-[#07080D]/45 to-transparent"
+                />
+                <div className="absolute inset-x-0 bottom-0 p-4">
+                  <p className="font-mono text-[11px] font-medium uppercase tracking-[0.2em] text-slate-200/90">
+                    ANITS &bull; 2024–2028
+                  </p>
+                  <p className="mt-1 font-display text-base font-bold text-white sm:text-lg">
+                    B.Tech CSE (Data Science)
+                  </p>
+                </div>
+              </div>
+
+              {/* Bottom Analytics Focus Strip */}
+              <div className="mt-3 flex items-center justify-between gap-4 rounded-2xl border border-slate-900/10 bg-slate-100/85 px-4 py-3 dark:border-white/10 dark:bg-[#07080D]/80">
+                <div className="min-w-0">
+                  <div className="flex items-center gap-1.5 font-mono text-[11px] font-semibold uppercase tracking-[0.16em] text-[#3B82F6] dark:text-[#00D9FF]">
+                    <BarChart3 className="h-3.5 w-3.5 shrink-0" />
+                    <span>Analytics Focus</span>
+                  </div>
+                  <p className="mt-1 text-xs leading-snug text-slate-600 dark:text-[#A0A6B5]">
+                    Power BI, EDA &amp; Classification
+                  </p>
+                </div>
+
+                {/* Minimal Sparkline Trend */}
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 124 38"
+                  className="h-9 w-28 shrink-0"
+                  fill="none"
+                >
+                  <defs>
+                    <linearGradient id="heroSparklineGradient" x1="4" y1="30" x2="118" y2="8" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stopColor="#3B82F6" />
+                      <stop offset="100%" stopColor="#00D9FF" />
+                    </linearGradient>
+                  </defs>
+                  <line
+                    x1="4"
+                    y1="33"
+                    x2="120"
+                    y2="33"
+                    stroke="currentColor"
+                    className="text-slate-300 dark:text-white/15"
+                    strokeWidth="1"
+                  />
+                  <path
+                    d="M6 30 C 24 27, 28 20, 42 20 C 56 20, 62 15, 78 15 C 94 15, 104 12, 118 8"
+                    stroke="url(#heroSparklineGradient)"
+                    strokeWidth="2.2"
+                    strokeLinecap="round"
+                  />
+                  <circle cx="42" cy="20" r="2.6" fill="#E0F7FF" />
+                  <circle cx="78" cy="15" r="2.6" fill="#3B82F6" />
+                  <circle cx="118" cy="8" r="3" fill="#00D9FF" />
+                </svg>
               </div>
             </div>
-
-            {/* Subtle Floating Metadata Pills */}
-            <motion.div
-              animate={shouldReduceMotion ? undefined : { y: [0, -6, 0] }}
-              transition={{ duration: 4.5, repeat: Infinity, ease: 'easeInOut' }}
-              className="glass-card absolute -bottom-3 left-1/2 -translate-x-1/2 whitespace-nowrap rounded-full px-4 py-2 shadow-glow-cyan"
-            >
-              <p className="font-mono text-xs font-semibold text-slate-900 dark:text-white">
-                <span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-emerald-400" />
-                Data Science &bull; BI &bull; Frontend
-              </p>
-            </motion.div>
           </motion.div>
         </div>
       </div>
