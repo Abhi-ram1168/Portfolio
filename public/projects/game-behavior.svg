@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" rx="16" fill="#0A0D16"/>
+  <rect x="1" y="1" width="798" height="478" rx="15" stroke="#1E293B" stroke-width="2"/>
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="800" y2="480" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.06"/>
+    </linearGradient>
+    <linearGradient id="bar1" x1="0" y1="1" x2="0" y2="0">
+      <stop stop-color="#3B82F6"/>
+      <stop offset="1" stop-color="#00D9FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="480" rx="16" fill="url(#g1)"/>
+  <!-- Top Window Bar -->
+  <rect x="24" y="20" width="752" height="44" rx="10" fill="#10131C" stroke="#1E293B"/>
+  <circle cx="46" cy="42" r="5" fill="#EF4444" opacity="0.8"/>
+  <circle cx="64" cy="42" r="5" fill="#F59E0B" opacity="0.8"/>
+  <circle cx="82" cy="42" r="5" fill="#10B981" opacity="0.8"/>
+  <text x="108" y="47" fill="#A0A6B5" font-family="monospace" font-size="13">R Shiny Dashboard // Gaming Addiction Risk Classifier</text>
+  <rect x="646" y="30" width="114" height="24" rx="12" fill="#00D9FF" fill-opacity="0.14" stroke="#00D9FF" stroke-opacity="0.45"/>
+  <text x="665" y="46" fill="#00D9FF" font-family="monospace" font-size="11">Random Forest</text>
+
+  <!-- Left Chart Card -->
+  <rect x="24" y="84" width="468" height="248" rx="12" fill="#10131C" stroke="#1F2937"/>
+  <text x="44" y="114" fill="#FFFFFF" font-family="sans-serif" font-size="15" font-weight="600">Weekly Gaming Hours vs. Risk Tier</text>
+  <text x="44" y="134" fill="#A0A6B5" font-family="monospace" font-size="11">Exploratory Analysis &amp; Session Frequency Distribution</text>
+  <!-- Gridlines -->
+  <line x1="44" y1="165" x2="472" y2="165" stroke="#1E293B" stroke-dasharray="4 4"/>
+  <line x1="44" y1="210" x2="472" y2="210" stroke="#1E293B" stroke-dasharray="4 4"/>
+  <line x1="44" y1="255" x2="472" y2="255" stroke="#1E293B" stroke-dasharray="4 4"/>
+  <line x1="44" y1="300" x2="472" y2="300" stroke="#334155"/>
+  <!-- Bars -->
+  <rect x="64" y="242" width="38" height="58" rx="6" fill="url(#bar1)" opacity="0.7"/>
+  <rect x="122" y="216" width="38" height="84" rx="6" fill="url(#bar1)" opacity="0.85"/>
+  <rect x="180" y="182" width="38" height="118" rx="6" fill="url(#bar1)"/>
+  <rect x="238" y="156" width="38" height="144" rx="6" fill="#8B5CF6"/>
+  <rect x="296" y="198" width="38" height="102" rx="6" fill="url(#bar1)" opacity="0.9"/>
+  <rect x="354" y="228" width="38" height="72" rx="6" fill="url(#bar1)" opacity="0.75"/>
+  <rect x="412" y="258" width="38" height="42" rx="6" fill="#3B82F6" opacity="0.6"/>
+  <!-- Trend line -->
+  <path d="M83 240 L141 214 L199 180 L257 154 L315 196 L373 226 L431 256" stroke="#00D9FF" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="257" cy="154" r="5" fill="#00D9FF"/>
+
+  <!-- Right Panel: Feature Importance & Recommendation -->
+  <rect x="510" y="84" width="266" height="248" rx="12" fill="#10131C" stroke="#1F2937"/>
+  <text x="530" y="114" fill="#FFFFFF" font-family="sans-serif" font-size="14" font-weight="600">Key Risk Predictors</text>
+  <text x="530" y="146" fill="#A0A6B5" font-family="monospace" font-size="11">Weekly Playtime</text>
+  <rect x="530" y="154" width="226" height="8" rx="4" fill="#1E293B"/>
+  <rect x="530" y="154" width="194" height="8" rx="4" fill="#00D9FF"/>
+  <text x="530" y="186" fill="#A0A6B5" font-family="monospace" font-size="11">Session Frequency</text>
+  <rect x="530" y="194" width="226" height="8" rx="4" fill="#1E293B"/>
+  <rect x="530" y="194" width="166" height="8" rx="4" fill="#3B82F6"/>
+  <text x="530" y="226" fill="#A0A6B5" font-family="monospace" font-size="11">Late-Night Sessions</text>
+  <rect x="530" y="234" width="226" height="8" rx="4" fill="#1E293B"/>
+  <rect x="530" y="234" width="132" height="8" rx="4" fill="#8B5CF6"/>
+
+  <rect x="530" y="260" width="226" height="54" rx="8" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.35"/>
+  <text x="544" y="282" fill="#00D9FF" font-family="monospace" font-size="11">R SHINY RECOMMENDATION</text>
+  <text x="544" y="300" fill="#E2E8F0" font-family="sans-serif" font-size="11">Personalized break intervals</text>
+
+  <!-- Bottom Metrics Strip -->
+  <rect x="24" y="350" width="238" height="104" rx="12" fill="#10131C" stroke="#1F2937"/>
+  <text x="44" y="382" fill="#A0A6B5" font-family="monospace" font-size="11">MODEL ENGINE</text>
+  <text x="44" y="416" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="700">Random Forest</text>
+  <text x="44" y="438" fill="#00D9FF" font-family="monospace" font-size="11">Classification Pipeline</text>
+
+  <rect x="281" y="350" width="238" height="104" rx="12" fill="#10131C" stroke="#1F2937"/>
+  <text x="301" y="382" fill="#A0A6B5" font-family="monospace" font-size="11">DATA PREP</text>
+  <text x="301" y="416" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="700">R + EDA</text>
+  <text x="301" y="438" fill="#8B5CF6" font-family="monospace" font-size="11">Cleaned Behavioral Features</text>
+
+  <rect x="538" y="350" width="238" height="104" rx="12" fill="#10131C" stroke="#1F2937"/>
+  <text x="558" y="382" fill="#A0A6B5" font-family="monospace" font-size="11">OUTPUT</text>
+  <text x="558" y="416" fill="#FFFFFF" font-family="sans-serif" font-size="22" font-weight="700">Interactive UI</text>
+  <text x="558" y="438" fill="#3B82F6" font-family="monospace" font-size="11">Risk Tier &amp; Guidance</text>
+</svg>
