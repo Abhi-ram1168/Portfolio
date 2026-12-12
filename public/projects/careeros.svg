@@ -5,7 +5,7 @@
   <rect x="24" y="20" width="752" height="44" rx="10" fill="#10131C" stroke="#1E293B"/>
   <text x="44" y="47" fill="#FFFFFF" font-family="monospace" font-size="13">CareerOS // Adaptive AI Career Learning Platform (2026)</text>
   <rect x="614" y="30" width="144" height="24" rx="12" fill="#F59E0B" fill-opacity="0.14" stroke="#F59E0B" stroke-opacity="0.45"/>
-  <text x="630" y="46" fill="#FBBF24" font-family="monospace" font-size="11">In Development</text>
+  <text x="630" y="46" fill="#FBBF24" font-family="monospace" font-size="11">Running</text>
 
   <!-- Node Graph Area -->
   <rect x="24" y="84" width="752" height="246" rx="12" fill="#0D111D" stroke="#1F2937"/>
