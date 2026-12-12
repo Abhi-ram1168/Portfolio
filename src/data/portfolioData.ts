@@ -494,7 +494,7 @@ export const PROJECTS: ProjectItem[] = [
       "Multi-source satellite, radar, weather & terrain fusion concept",
     ],
     githubUrl: "",
-    linksArePlaceholder: true,
+    linksArePlaceholder: "https://rain-shield-ai.onrender.com/",
   },
   {
     id: "careeros",
