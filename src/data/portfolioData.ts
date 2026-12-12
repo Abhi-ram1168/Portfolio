@@ -493,7 +493,7 @@ export const PROJECTS: ProjectItem[] = [
       "Designed for Smart India Hackathon",
       "Multi-source satellite, radar, weather & terrain fusion concept",
     ],
-    githubUrl: "",
+    githubUrl: "https://github.com/Abhi-ram1168/rain-shield-ai",
     linksArePlaceholder: "https://rain-shield-ai.onrender.com/",
   },
   {
