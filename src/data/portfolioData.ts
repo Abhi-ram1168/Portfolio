@@ -157,8 +157,8 @@ export const PROFILE: ProfileData = {
   location: "Visakhapatnam, Andhra Pradesh, India",
   email: "abhideepu1168@gmail.com",
   phone: "9492591168",
-  photoUrl: "/images/Profile.png",
-  resumeUrl: "/Mahadasa_Abhiram_Resume.pdf",
+  photoUrl: "images/Profile.png",
+  resumeUrl: "Mahadasa_Abhiram_Resume.pdf",
   resumeFileName: "Mahadasa_Abhiram_Resume.pdf",
   interests: [
     "Data Science",
@@ -452,7 +452,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "Data Science & ML",
     status: "Completed",
     timeframe: "Completed Project",
-    image: "/projects/game-behavior.svg",
+    image: "projects/game-behavior.svg",
     technologies: ["R", "R Shiny", "Random Forest", "Data Visualization"],
     summary:
       "Built an interactive R Shiny dashboard to analyze online gaming behavior and identify potential addiction-risk patterns using data cleaning, exploratory data analysis, and Random Forest classification.",
@@ -476,7 +476,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "AI & Disaster Tech",
     status: "Proposed Concept",
     timeframe: "Smart India Hackathon Proposal",
-    image: "/projects/rain-shield.svg",
+    image: "projects/rain-shield.svg",
     technologies: ["Python", "Machine Learning", "React", "FastAPI", "GIS"],
     summary:
       "Proposed an AI-powered disaster-management system concept for heavy rainfall forecasting and flood-risk prediction using multi-source data fusion.",
@@ -494,7 +494,7 @@ export const PROJECTS: ProjectItem[] = [
       "Multi-source satellite, radar, weather & terrain fusion concept",
     ],
     githubUrl: "https://github.com/Abhi-ram1168/rain-shield-ai",
-    linksArePlaceholder: "https://rain-shield-ai.onrender.com/",
+    demoUrl: "https://rain-shield-ai.onrender.com/",
   },
   {
     id: "careeros",
@@ -503,7 +503,7 @@ export const PROJECTS: ProjectItem[] = [
     category: "Major Project",
     status: "In Development",
     timeframe: "2026 • Active Development",
-    image: "/projects/careeros.svg",
+    image: "projects/careeros.svg",
     technologies: [
       "Python",
       "Pandas",
